@@ -1,0 +1,12 @@
+.env.local
+.DS_Store
+*.log
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+node_modules/
+dist/
+build/
+.turbo/
